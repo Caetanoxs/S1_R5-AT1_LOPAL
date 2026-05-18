@@ -1,7 +1,9 @@
-let soma = 0;
-let total = ""
-for (let i = 1; i <= 10; i++) {
-        total += `${soma} +  ${i} = ${soma+i}  `;
-        soma = soma + i;
-    }
-    alert(total);
+let num
+let multi
+do {
+    num = Number(prompt("Insira um número"))
+} while (isNaN(num) || num < 1);
+for (let i = 1; i <= 10; i++){
+   multi = num*i
+    alert(`${num}*${i}=${multi}`)
+  }
